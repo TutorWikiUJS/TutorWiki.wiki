@@ -5,11 +5,11 @@
 ## 快速导航
 
 - 参与方式
- 1. 提交Pull Request（推荐）
+ 1. 提交Pull Request（极力推荐）
     * [Git教程][1]
     * [Pull Request文字版本][2]
     * [Github流程,图文扯蛋版][P&R]
-2. 提交Issues
+ 2. 提交Issues (较为方便)
     * [直接开启一个Issues][3]
 
 - Markdown
