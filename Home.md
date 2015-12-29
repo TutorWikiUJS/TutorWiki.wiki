@@ -9,7 +9,7 @@
     * [Git教程][1]
     * [Pull Request文字版本][2]
     * [Github流程,图文扯蛋版][P&R]
- 2. 提交Issues (较为方便)
+ 2. 提交Issues (较为快速)
     * [直接开启一个Issues][3]
 
 - Markdown
