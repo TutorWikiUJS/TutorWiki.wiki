@@ -24,12 +24,6 @@
     * 邮箱：TutorWiki@reficul.xyz
     * QQ群： 283388738
 
----
-
-## 许可：
-GPLv3
-
-
 
   [P&R]: https://github.com/doggy8088/Learn-Git-in-30-days/blob/master/docs/28%20%E4%BA%86%E8%A7%A3%20GitHub%20%E4%B8%8A%20forks%20%E8%88%87%20pull%20request%20%E7%9A%84%E7%89%88%E6%8E%A7%E6%B5%81%E7%A8%8B.markdown#使用-fork-功能
   [PRonline]: https://github.com/xuzhenglun/TutorWiki/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8%E7%BA%BF%E7%BC%96%E8%BE%91%E5%B9%B6%E8%BF%85%E9%80%9F%E6%8F%90%E4%BA%A4Pull-Request
