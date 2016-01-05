@@ -6,7 +6,7 @@
 
 - 参与方式
  1. [在线编辑并迅速提交Pull Request][PRonline] (推荐，较方便)
- 2. Fork到本地修改后提交Pull Request (推荐,比较麻烦，但是长远来看是值得的)
+ 2. Fork到本地修改后提交Pull Request (推荐,比较麻烦，但是长远来看是值得的，毕竟不会上Github抄代码的码农不是好码农，对吧？)
     * [Git教程][1]
     * [Pull Request文字版本][2]
     * [Github流程,图文扯蛋版][P&R]
