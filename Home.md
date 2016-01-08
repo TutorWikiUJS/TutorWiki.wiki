@@ -13,6 +13,7 @@
     * [Github流程,图文扯蛋版][P&R]
  3. 提交Issues (最为快速)
     * [直接开启一个Issues][3]
+ 4. 发送邮件到TutorWiki@reficul.xyz
 
 - Markdown
     * [什么是Markdown][4]
